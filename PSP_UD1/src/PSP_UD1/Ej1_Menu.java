@@ -26,10 +26,10 @@ public class Ej1_Menu {
 	}
 
 	public static void mostrarMenu() {
-		System.out.println("1. uname -a        → Información completa del sistema");
-		System.out.println("2. hostnamectl     → Información del host");
-		System.out.println("3. lscpu           → Información de la CPU");
-		System.out.println("4. timedatectl     → Fecha y hora del sistema");
+		System.out.println("1. uname -a");
+		System.out.println("2. hostnamectl");
+		System.out.println("3. lscpu");
+		System.out.println("4. timedatectl");
 		System.out.println("5. Salir");
 		System.out.print("Seleccione una opción: ");
 	}
